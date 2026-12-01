@@ -29,6 +29,8 @@ nav.scrolled { min-height: 56px; border-color: #ffffff26; background: linear-gra
 .nav-links a { position: relative; z-index: 1; padding: 10px 18px; border-radius: 999px; color: #d8dbd3; font: 600 13px 'DM Sans', sans-serif; transition: color .35s; }
 .nav-links a:hover { color: #fff; }
 .nav-links a.on { color: #1f211c; }
+.nav-links .github-link { flex: 0 0 40px; width: 40px; height: 36px; display: grid; place-items: center; margin-left: 2px; padding: 0; border: 0; border-radius: 999px; color: #d8dbd3; font: inherit; transition: color .35s; }
+.github-link svg { width: 19px; height: 19px; }
 .nav-pill, .nav-hover { position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 0; width: 0; border-radius: 999px; opacity: 0; pointer-events: none; }
 .nav-pill { background: linear-gradient(145deg, #edcc76, #d4aa48); box-shadow: 0 1px 0 #ffffff80 inset, 0 6px 18px #d9b45a40; }
 .nav-hover { background: #ffffff14; }
@@ -265,6 +267,7 @@ footer span { padding: 0 6px; color: var(--rust); }
   .brand b { font-size: 7px; }
   .nav-links { gap: 0; padding: 3px; }
   .nav-links a { padding: 9px 10px; font-size: 11px; }
+  .nav-links .github-link { flex-basis: 34px; width: 34px; height: 32px; margin-left: 0; }
   .brand-mark { width: 32px; height: 32px; }
   #ht { width: 92vw; }
   #ht h1 { font-size: min(12vw, calc(80 * var(--u))); }
@@ -311,6 +314,7 @@ footer span { padding: 0 6px; color: var(--rust); }
   .brand b { display: none; }
   .brand { font-size: 10px; }
   .nav-links a { padding: 9px 7px; font-size: 9px; }
+  .nav-links .github-link { flex-basis: 30px; width: 30px; height: 28px; }
   .comparison-meta { align-items: flex-start; flex-direction: column; gap: 3px; }
   .route-summary > strong { font-size: 12px; }
 }
